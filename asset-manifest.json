@@ -1,0 +1,19 @@
+{
+  "files": {
+    "main.css": "/Mini-Project-Ipod/static/css/main.66c406cf.css",
+    "main.js": "/Mini-Project-Ipod/static/js/main.69685915.js",
+    "static/media/TroyBoiAfterhours.mp3": "/Mini-Project-Ipod/static/media/TroyBoiAfterhours.2463092703220882fe2d.mp3",
+    "static/media/coverflow.png": "/Mini-Project-Ipod/static/media/coverflow.8fd5fa6b3193238e9882.png",
+    "static/media/albums.png": "/Mini-Project-Ipod/static/media/albums.212396925861df2bc7cc.png",
+    "static/media/games.jpg": "/Mini-Project-Ipod/static/media/games.267611de302a8f6dc337.jpg",
+    "static/media/thumbnail.jpg": "/Mini-Project-Ipod/static/media/thumbnail.1917b898efdbfcba9342.jpg",
+    "static/media/artists.jpg": "/Mini-Project-Ipod/static/media/artists.0fa55793919e01da85c4.jpg",
+    "index.html": "/Mini-Project-Ipod/index.html",
+    "main.66c406cf.css.map": "/Mini-Project-Ipod/static/css/main.66c406cf.css.map",
+    "main.69685915.js.map": "/Mini-Project-Ipod/static/js/main.69685915.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.66c406cf.css",
+    "static/js/main.69685915.js"
+  ]
+}
